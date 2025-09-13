@@ -1,0 +1,1 @@
+Stock Predictor AP - clean v2\nFiles: stock_predictor_ap_final.py, requirements.txt\nDeploy to Streamlit Cloud and set FMP_API_KEY in secrets if desired.
